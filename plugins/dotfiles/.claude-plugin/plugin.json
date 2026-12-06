@@ -6,8 +6,8 @@
   "author": {
     "name": "Jeff Williams"
   },
-  "homepage": "https://github.com/jwill824/claude-plugins/tree/main/plugins/dotfiles",
-  "repository": "https://github.com/jwill824/claude-plugins",
+  "homepage": "https://github.com/Thingstead/claude-plugins/tree/main/plugins/dotfiles",
+  "repository": "https://github.com/Thingstead/claude-plugins",
   "license": "MIT",
   "keywords": [
     "dotfiles",

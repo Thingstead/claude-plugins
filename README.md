@@ -10,12 +10,12 @@ A [Claude Code](https://code.claude.com) plugin marketplace. Each plugin lives i
 ## Install
 
 ```
-/plugin marketplace add jwill824/claude-plugins
+/plugin marketplace add Thingstead/claude-plugins
 /plugin install disk-reclaim@thingstead
 /plugin install dotfiles@thingstead
 ```
 
-From a shell: `claude plugin marketplace add jwill824/claude-plugins` and `claude plugin install disk-reclaim@thingstead`. Update with `claude plugin update disk-reclaim`.
+From a shell: `claude plugin marketplace add Thingstead/claude-plugins` and `claude plugin install disk-reclaim@thingstead`. Update with `claude plugin update disk-reclaim`.
 
 The plugin route is the only supported one. The skills share scripts and reference files at the plugin root (`${CLAUDE_PLUGIN_ROOT}`), which exists only for installed plugins, so copying a single skill folder into `~/.claude/skills/` no longer works. To try a local checkout without installing, run `claude --plugin-dir plugins/disk-reclaim`.
 
